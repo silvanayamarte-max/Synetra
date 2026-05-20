@@ -1,0 +1,36 @@
+// =====================
+// MAIN — Synetra
+// Importa todos los partials
+// =====================
+
+@use 'sass:color';
+
+// 1. Variables y configuración
+@import 'variables';
+
+// 2. Mixins y helpers
+@import 'mixins';
+
+// 3. Estilos base y utilidades
+@import 'base';
+
+// 4. Componentes de navegación
+@import 'navbar';
+
+// 5. Hero y banners
+@import 'hero';
+
+// 6. Cards
+@import 'cards';
+
+// 7. Secciones
+@import 'sections';
+
+// 8. Animaciones
+@import 'animations';
+
+// 9. Footer
+@import 'footer';
+
+// 10. Responsive (siempre al final)
+@import 'responsive';

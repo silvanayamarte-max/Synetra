@@ -1,0 +1,183 @@
+// =====================
+// CARDS — Synetra (tema cálido)
+// =====================
+
+%card-shared {
+    @include card-base;
+    @include hover-lift;
+    height: 100%;
+    box-shadow: $shadow-card;
+}
+
+.card-service {
+    @extend %card-shared;
+
+    &__icon {
+        width: 46px;
+        height: 46px;
+        @include flex-center;
+        border-radius: $radius-sm;
+        background: rgba($color-accent, 0.1);
+        margin-bottom: $sp-sm;
+        font-size: 1.2rem;
+
+        &--taupe {
+            background: rgba($color-taupe, 0.1);
+        }
+    }
+
+    &__title {
+        font-size: 1.05rem;
+        font-weight: 700;
+        color: $color-text;
+        margin-bottom: $sp-xs;
+    }
+
+    &__desc {
+        font-size: 0.9rem;
+        color: $color-muted;
+        line-height: 1.7;
+        margin: 0;
+    }
+
+    &__list {
+        margin-top: $sp-sm;
+        padding: 0;
+
+        li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.5rem;
+            font-size: 0.88rem;
+            color: $color-muted;
+            margin-bottom: 0.4rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 1px solid $color-border;
+
+            &:last-child { border: none; }
+
+            &::before {
+                content: '→';
+                color: $color-accent;
+                flex-shrink: 0;
+                margin-top: 2px;
+            }
+        }
+    }
+}
+
+.card-pillar {
+    @extend %card-shared;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 3px;
+        background: linear-gradient(90deg, $color-accent, $color-taupe);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: $transition-slow;
+    }
+
+    &:hover::before { transform: scaleX(1); }
+
+    &__number {
+        font-size: 2.8rem;
+        font-weight: 800;
+        font-family: $font-display;
+        @include gradient-text;
+        line-height: 1;
+        margin-bottom: $sp-xs;
+    }
+
+    &__name {
+        font-size: 1.05rem;
+        font-weight: 700;
+        color: $color-text;
+        margin-bottom: $sp-xs;
+    }
+
+    &__desc {
+        font-size: 0.88rem;
+        color: $color-muted;
+        margin: 0;
+    }
+}
+
+.card-course {
+    @extend %card-shared;
+
+    &__tag {
+        display: inline-block;
+        font-size: 0.72rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: $color-accent;
+        margin-bottom: $sp-xs;
+    }
+
+    &__title {
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: $color-text;
+        margin-bottom: $sp-xs;
+    }
+
+    &__desc {
+        font-size: 0.9rem;
+        color: $color-muted;
+        margin-bottom: $sp-sm;
+    }
+
+    &__footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: auto;
+        padding-top: $sp-sm;
+        border-top: 1px solid $color-border;
+
+        span { font-size: 0.8rem; color: $color-muted; }
+    }
+}
+
+.card-stat {
+    background: $color-surface;
+    border: 1px solid $color-border;
+    border-radius: $radius-md;
+    padding: $sp-md $sp-sm;
+    text-align: center;
+    box-shadow: $shadow-card;
+
+    &__value {
+        font-size: 2.4rem;
+        font-weight: 800;
+        font-family: $font-display;
+        @include gradient-text;
+        line-height: 1;
+        margin-bottom: 0.3rem;
+    }
+
+    &__label {
+        font-size: 0.85rem;
+        color: $color-muted;
+        margin: 0;
+        font-weight: 400;
+    }
+}
+
+// Bootstrap card override
+.card {
+    background: $color-surface !important;
+    border: 1px solid $color-border !important;
+    color: $color-text !important;
+    border-radius: $radius-md !important;
+    box-shadow: $shadow-card !important;
+}

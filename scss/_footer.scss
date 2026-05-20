@@ -1,0 +1,99 @@
+// =====================
+// FOOTER — Synetra (tema cálido)
+// =====================
+
+.footer {
+    background: $color-text;
+    padding: $sp-lg 0 $sp-md;
+
+    &__logo {
+        font-family: $font-display;
+        font-weight: 700;
+        font-size: 1.3rem;
+        color: $color-white;
+        margin-bottom: $sp-sm;
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+
+        .brand-icon path,
+        .brand-icon circle { stroke: $color-accent; }
+    }
+
+    &__tagline {
+        font-size: 0.88rem;
+        color: rgba($color-white, 0.45);
+        max-width: 260px;
+        margin-bottom: $sp-md;
+    }
+
+    &__heading {
+        font-size: 0.75rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: rgba($color-white, 0.4);
+        margin-bottom: $sp-sm;
+    }
+
+    &__links {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+
+        a {
+            font-size: 0.9rem;
+            color: rgba($color-white, 0.6);
+            transition: $transition;
+
+            &:hover {
+                color: $color-accent;
+                padding-left: 4px;
+            }
+        }
+    }
+
+    &__divider {
+        border: none;
+        border-top: 1px solid rgba($color-white, 0.08);
+        margin: $sp-md 0 $sp-sm;
+    }
+
+    &__bottom {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: $sp-sm;
+
+        p {
+            font-size: 0.82rem;
+            color: rgba($color-white, 0.35);
+            margin: 0;
+        }
+
+        @include tablet { flex-direction: column; text-align: center; }
+    }
+
+    &__social {
+        display: flex;
+        gap: 0.5rem;
+
+        a {
+            width: 36px;
+            height: 36px;
+            @include flex-center;
+            border-radius: $radius-sm;
+            border: 1px solid rgba($color-white, 0.12);
+            color: rgba($color-white, 0.5);
+            font-size: 0.9rem;
+            transition: $transition;
+
+            &:hover {
+                border-color: $color-accent;
+                color: $color-accent;
+                background: rgba($color-accent, 0.1);
+            }
+        }
+    }
+}

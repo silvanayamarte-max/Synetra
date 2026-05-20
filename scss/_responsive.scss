@@ -1,0 +1,50 @@
+// =====================
+// RESPONSIVE — Synetra
+// =====================
+
+@media (max-width: $bp-md) {
+    .hero {
+        min-height: 72vh;
+        &__title { font-size: 2.1rem; }
+        &__cta { flex-direction: column; align-items: center; }
+        &__deco { display: none; }
+    }
+
+    .banner { min-height: 26vh; }
+    .section__header { margin-bottom: $sp-md; }
+    .cta-banner__buttons { flex-direction: column; align-items: center; }
+    .about__visual { margin-bottom: $sp-md; }
+}
+
+@media (max-width: $bp-sm) {
+    .hero {
+        min-height: 62vh;
+        &__title    { font-size: 1.9rem; }
+        &__subtitle { font-size: 0.95rem; }
+    }
+
+    .banner {
+        min-height: 22vh;
+        &__title { font-size: 1.6rem; }
+    }
+
+    .navbar-brand { font-size: 1.1rem; }
+
+    .section-title { font-size: 1.6rem; }
+
+    .contact__form { padding: $sp-sm; }
+
+    .footer { padding: $sp-md 0 $sp-sm; }
+
+    .btn-accent,
+    .btn-outline,
+    .btn-ghost,
+    .btn-taupe {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (min-width: $bp-xl) {
+    .hero__title { font-size: 4.5rem; }
+}

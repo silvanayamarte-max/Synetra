@@ -1,0 +1,144 @@
+// =====================
+// BASE & RESET — Synetra
+// Tema cálido / claro
+// =====================
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+    font-family: $font-body;
+    background-color: $color-bg;
+    color: $color-text;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: $font-display;
+    font-weight: 700;
+    line-height: 1.2;
+    color: $color-text;
+}
+
+p {
+    color: $color-muted;
+    &.lead {
+        font-size: 1.1rem;
+        color: rgba($color-text, 0.7);
+    }
+}
+
+a {
+    color: $color-accent;
+    text-decoration: none;
+    transition: $transition;
+    &:hover { color: $color-accent-dark; }
+}
+
+img { max-width: 100%; height: auto; display: block; }
+ul  { list-style: none; }
+.container { max-width: 1180px; }
+
+// =====================
+// UTILITIES
+// =====================
+
+.text-accent { @include gradient-text; }
+
+.badge-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: rgba($color-accent, 0.1);
+    color: $color-accent;
+    border: 1px solid rgba($color-accent, 0.25);
+    padding: 0.3rem 1rem;
+    border-radius: $radius-pill;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: $sp-sm;
+
+    &--taupe {
+        background: rgba($color-taupe, 0.1);
+        color: $color-taupe;
+        border-color: rgba($color-taupe, 0.25);
+    }
+}
+
+.section-title {
+    font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+    margin-bottom: $sp-sm;
+    font-weight: 700;
+    &--center { text-align: center; }
+}
+
+.section-subtitle {
+    font-size: 1.05rem;
+    color: $color-muted;
+    max-width: 580px;
+    &--center { text-align: center; margin: 0 auto; }
+}
+
+// =====================
+// BOTONES
+// =====================
+
+%btn-shared { @include btn-base; }
+
+.btn-accent {
+    @extend %btn-shared;
+    background: $color-accent;
+    color: $color-white;
+    &:hover {
+        background: $color-accent-dark;
+        color: $color-white;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba($color-accent, 0.3);
+    }
+}
+
+.btn-outline {
+    @extend %btn-shared;
+    background: transparent;
+    color: $color-accent;
+    border: 2px solid $color-accent;
+    &:hover {
+        background: rgba($color-accent, 0.08);
+        color: $color-accent;
+        transform: translateY(-2px);
+    }
+}
+
+.btn-ghost {
+    @extend %btn-shared;
+    background: rgba($color-text, 0.06);
+    color: $color-text;
+    border: 1px solid $color-border;
+    &:hover {
+        background: rgba($color-text, 0.1);
+        color: $color-text;
+    }
+}
+
+.btn-taupe {
+    @extend %btn-shared;
+    background: $color-taupe;
+    color: $color-white;
+    &:hover {
+        background: $color-accent-dark;
+        color: $color-white;
+        transform: translateY(-2px);
+    }
+}

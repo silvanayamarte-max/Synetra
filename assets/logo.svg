@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" class="brand-icon">
+  <!-- Curva superior del S (salmón) -->
+  <path d="M30 10 C30 10, 18 8, 16 16 C14 22, 24 24, 24 24" 
+        stroke="#c9745e" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- Curva inferior del S (taupe) -->
+  <path d="M24 24 C24 24, 34 26, 32 34 C30 40, 18 38, 18 38" 
+        stroke="#8b7355" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- Punto superior (salmón) -->
+  <circle cx="32" cy="10" r="2.5" fill="#c9745e"/>
+  <!-- Punto inferior (taupe) -->
+  <circle cx="16" cy="38" r="2.5" fill="#8b7355"/>
+</svg>

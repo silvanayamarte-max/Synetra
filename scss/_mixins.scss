@@ -1,0 +1,61 @@
+// =====================
+// MIXINS — Synetra
+// =====================
+
+@mixin flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@mixin gradient-accent {
+    background: linear-gradient(135deg, $color-accent 0%, $color-taupe 100%);
+}
+
+@mixin gradient-text {
+    background: linear-gradient(135deg, $color-accent 0%, $color-taupe 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+@mixin card-base {
+    background: $color-surface;
+    border: 1px solid $color-border;
+    border-radius: $radius-md;
+    padding: $sp-md;
+    transition: $transition;
+}
+
+@mixin hover-lift {
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: $shadow-hover;
+    }
+}
+
+@mixin section-padding {
+    padding: $sp-xl 0;
+    @media (max-width: $bp-md) { padding: $sp-lg 0; }
+    @media (max-width: $bp-sm) { padding: $sp-md 0; }
+}
+
+@mixin mobile  { @media (max-width: #{$bp-sm}) { @content; } }
+@mixin tablet  { @media (max-width: #{$bp-md}) { @content; } }
+@mixin desktop { @media (max-width: #{$bp-lg}) { @content; } }
+
+@mixin btn-base {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.8rem;
+    border-radius: $radius-pill;
+    font-family: $font-display;
+    font-weight: 600;
+    font-size: 0.9rem;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    border: none;
+    transition: $transition;
+    text-decoration: none;
+}

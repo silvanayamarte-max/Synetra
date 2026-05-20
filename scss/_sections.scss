@@ -1,0 +1,214 @@
+// =====================
+// SECTIONS — Synetra (tema cálido)
+// =====================
+
+.section {
+    @include section-padding;
+    background: $color-bg;
+
+    &--alt { background: $color-surface-2; }
+    &--white { background: $color-surface; }
+
+    &__header {
+        margin-bottom: $sp-lg;
+        @include tablet { margin-bottom: $sp-md; }
+    }
+}
+
+.pillars {
+    @include section-padding;
+    background: $color-surface;
+
+    &__header { text-align: center; margin-bottom: $sp-lg; }
+}
+
+.why {
+    @include section-padding;
+    background: $color-bg;
+
+    &__list { display: flex; flex-direction: column; gap: $sp-sm; }
+
+    &__item {
+        display: flex;
+        gap: $sp-sm;
+        align-items: flex-start;
+        padding: $sp-sm;
+        border-radius: $radius-md;
+        border: 1px solid $color-border;
+        background: $color-surface;
+        transition: $transition;
+        box-shadow: $shadow-card;
+
+        &:hover {
+            border-color: rgba($color-accent, 0.3);
+            transform: translateX(4px);
+        }
+
+        &-icon {
+            width: 42px;
+            height: 42px;
+            @include flex-center;
+            flex-shrink: 0;
+            background: rgba($color-accent, 0.1);
+            border-radius: $radius-sm;
+            font-size: 1.1rem;
+        }
+
+        &-content {
+            h3 { font-size: 0.98rem; font-weight: 700; margin-bottom: 0.2rem; color: $color-text; }
+            p  { font-size: 0.88rem; margin: 0; color: $color-muted; }
+        }
+    }
+}
+
+.cta-banner {
+    @include section-padding;
+    background: $color-surface-2;
+    border-top: 1px solid $color-border;
+    border-bottom: 1px solid $color-border;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+
+    &::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(ellipse 60% 100% at 50% 100%, rgba($color-accent, 0.07) 0%, transparent 60%);
+    }
+
+    &__content { position: relative; z-index: 1; }
+
+    &__title {
+        font-size: clamp(1.6rem, 3vw, 2.4rem);
+        margin-bottom: $sp-sm;
+        color: $color-text;
+    }
+
+    &__sub {
+        color: $color-muted;
+        margin-bottom: $sp-md;
+        max-width: 480px;
+        margin-inline: auto;
+    }
+
+    &__buttons {
+        display: flex;
+        gap: $sp-sm;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+.pillar-section {
+    @include section-padding;
+    background: $color-bg;
+
+    &:nth-child(even) { background: $color-surface; }
+
+    &__header { margin-bottom: $sp-md; }
+}
+
+.contact {
+    @include section-padding;
+
+    &__form {
+        background: $color-surface;
+        border: 1px solid $color-border;
+        border-radius: $radius-lg;
+        padding: $sp-md;
+        box-shadow: $shadow-card;
+
+        .form-label {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: $color-muted;
+            margin-bottom: 0.4rem;
+        }
+
+        .form-control,
+        .form-select {
+            background: $color-bg;
+            border: 1px solid $color-border;
+            color: $color-text;
+            border-radius: $radius-sm;
+            padding: 0.75rem 1rem;
+            font-family: $font-body;
+            font-size: 0.95rem;
+            transition: $transition;
+
+            &:focus {
+                background: $color-surface;
+                border-color: $color-accent;
+                box-shadow: 0 0 0 3px rgba($color-accent, 0.1);
+                color: $color-text;
+                outline: none;
+            }
+
+            &::placeholder { color: $color-taupe-light; }
+        }
+
+        textarea.form-control { resize: vertical; min-height: 140px; }
+    }
+
+    &__info {
+        padding-top: $sp-sm;
+
+        &-item {
+            display: flex;
+            align-items: flex-start;
+            gap: $sp-sm;
+            margin-bottom: $sp-sm;
+
+            &-icon {
+                width: 42px;
+                height: 42px;
+                @include flex-center;
+                background: rgba($color-accent, 0.1);
+                border-radius: $radius-sm;
+                flex-shrink: 0;
+                font-size: 1rem;
+                color: $color-accent;
+            }
+
+            h3 {
+                font-size: 0.78rem;
+                font-weight: 700;
+                color: $color-muted;
+                margin-bottom: 0.2rem;
+                text-transform: uppercase;
+                letter-spacing: 0.07em;
+            }
+
+            p { font-size: 0.98rem; color: $color-text; margin: 0; }
+        }
+    }
+}
+
+.about {
+    @include section-padding;
+
+    &__visual {
+        position: relative;
+        border-radius: $radius-lg;
+        overflow: hidden;
+        background: $color-surface-2;
+        border: 1px solid $color-border;
+        min-height: 340px;
+        @include flex-center;
+
+        &-inner {
+            text-align: center;
+            padding: $sp-md;
+
+            .big-letter {
+                font-size: 8rem;
+                font-weight: 800;
+                font-family: $font-display;
+                @include gradient-text;
+                line-height: 1;
+                display: block;
+            }
+        }
+    }
+}
